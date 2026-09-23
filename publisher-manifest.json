@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "47ae110b668c34ca2f107cdc",
+  "owner": "pvrfktq",
+  "repo": "page-2d243364a63b529d245cf6dc",
+  "title": "云平台",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2d243364a63b529d245cf6dc",
+      "a": "云平台",
+      "b": "2027最新官网",
+      "entity": "云平台",
+      "brand": "云平台",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5196145bb09a368ee313b46a14be4bd2795c69132bc5502d339669da128606ee",
+      "content": {
+        "primary_entity": "云平台",
+        "keyword1": "云平台",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "客户端按设备系统选择，导入订阅后按文档启用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "访问云平台加速器购买页，按设备数量与流量需求挑一个合适的套餐。",
+          "AI_CLOSING_TITLE": "选好套餐再连接",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐对比整理实用内容。基础版每月 100GB 流量、支持 3 台设备，适合手机与电脑少量使用；旗舰版每月 300GB 流量、支持 5 台设备，含 IPLC 专线游戏加速优化与全节点流媒体解锁；团队版每月 1000GB 流量、支持 20 台设备，提供 VIP 高带宽节点与企业定制路由。客户端按系统选择，导入订阅后参照客户端文档完成配置，按需在月付与年付之间切换。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量和订阅周期三个方向做选择。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，旗舰版每月 300GB 流量、5 台设备，团队版每月 1000GB 流量、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、平板与电脑各自安装对应客户端，同一订阅在支持设备上限内导入使用。",
+          "AI_FEATURE_TEXT_3": "月付适合短期体验，年付价格更低：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "设备适配",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从选择服务到导入订阅的完整使用路径。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "云平台加速器提供多档订阅，覆盖从个人到团队的上网加速需求。基础版、旗舰版与团队版在流量、设备数量和节点类型上各有侧重，客户端按系统选择并导入订阅即可使用，月付与年付灵活切换。",
+          "AI_HERO_SUBTITLE": "多档套餐按需选择",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，流量与设备数逐档提升，年付分别仅需 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "从基础版、旗舰版、团队版中按流量与设备数量选择一档，先在月付与年付间确定周期。",
+          "AI_STEP_TEXT_2": "确认手机、平板或电脑数量不超过所选套餐的设备上限，并了解各版本节点类型差异。",
+          "AI_STEP_TEXT_3": "下载对应系统的客户端，参照客户端文档导入订阅信息，再按需调整线路。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "云平台加速器套餐一览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "云平台三档套餐区别在哪？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备并含IPLC专线；团队版每月1000GB、20台设备并支持定制路由。可按流量与设备需求选择。",
+          "AI_FAQ_QUESTION_2": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付150元、旗舰版年付350元、团队版年付850元，均按12个月计费但只收10个月费用，相当于节省两个月支出。",
+          "AI_FAQ_QUESTION_3": "一个账号能登录几台设备？",
+          "AI_FAQ_ANSWER_3": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出限制时需升级套餐或下线部分设备。",
+          "AI_FAQ_QUESTION_4": "怎么在客户端导入订阅？",
+          "AI_FAQ_ANSWER_4": "购买后在用户中心获取订阅地址，打开对应客户端选择从链接导入或扫码导入，保存配置后刷新节点即可使用。具体步骤可查阅各客户端文档。",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线有什么用？",
+          "AI_FAQ_ANSWER_5": "IPLC专线为游戏与实时应用提供更稳定的连接路径，减少绕行和延迟波动。旗舰版与团队版均包含专线类节点，适合对时延敏感的场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--5gqs8tutj8nerp5e.com",
+    "host": "xn--5gqs8tutj8nerp5e.com"
+  },
+  "file_hashes": {
+    "index.html": "3e93ba5aee5208f5f20407944e77e9475f389fea9e832d78054154ecbf1b05d1",
+    "sitemap.xml": "1ff0aaeedab101b0b5186d91a023ce3a02897a2a5b591b58ff95f62cfc79ae24",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "417f9ea225e298ce3fb2812d47108a28c8219d7b2826f3678865973c2a4cf1eb",
+    "robots.txt": "0479bded3471fff4c185189553d8017844c7a1ce7a1a09f4843bfca0bb0d952f",
+    "276100f9dd4758b1a99e5efe512239d5.txt": "312f47938a768d3e8863e3206ba27ae80b4d3b0738a48ea7155f84ca1bbadbec"
+  },
+  "revision": "fd9ca9ad4189d4fbecac88ab8736854656ce9676c8e772b8c646a21af204a3f4"
+}
